@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🌳 Binary Tree Visualizer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>🌳 Binary Tree Visualizer</h1>
+    <p class="subtitle">Build, visualize, and explore Preorder, Inorder, and Postorder traversals.</p>
+  </header>
+
+  <section class="controls">
+    <input type="number" id="nodeValue" placeholder="Enter node value" />
+    <button onclick="insertNode()">➕ Insert Node</button>
+    <button onclick="animateTraversal('preorder')">🔁 Preorder</button>
+    <button onclick="animateTraversal('inorder')">🔁 Inorder</button>
+    <button onclick="animateTraversal('postorder')">🔁 Postorder</button>
+    <button onclick="resetTree()">🗑 Reset</button>
+  </section>
+
+  <main class="tree-area">
+    <svg id="lines"></svg>
+    <div id="tree"></div>
+  </main>
+
+  <section class="traversal">
+    <h3>Traversal Output</h3>
+    <p><b>Preorder:</b> <span id="preorder"></span></p>
+    <p><b>Inorder:</b> <span id="inorder"></span></p>
+    <p><b>Postorder:</b> <span id="postorder"></span></p>
+  </section>
+
+  <footer>
+    <p>Made Kartik Naik||Prasad Shete |  2025 Binary Tree Visualizer</p>
+  </footer>
+
+  <script src="script.js"></script>
+
+
+  <div id="algoBox" class="algo-box">
+    <h3>Current Algorithm</h3>
+    <pre id="algoText">No traversal selected</pre>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
